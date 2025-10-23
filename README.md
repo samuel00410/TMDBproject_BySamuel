@@ -1,0 +1,2 @@
+# TMDBproject_BySamuel
+練習打造屬於自己的TMDB影視探索專案
