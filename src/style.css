@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 確保 body 沒有預設 margin */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 額外的全域重置，以防 normalize.css 沒有完全生效 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+}
