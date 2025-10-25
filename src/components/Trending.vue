@@ -1,7 +1,9 @@
 <template>
-  <section class="trending_container bg-white dark:bg-[#1e293b] p-4 rounded-lg">
+  <section
+    class="trending_container bg-primary-light dark:bg-primary-dark p-4 rounded-lg"
+  >
     <div class="container mx-auto">
-      <div class="flex items-center gap-3 my-4">
+      <div class="flex items-center gap-3 mb-4">
         <h2 class="text-black dark:text-white text-2xl font-bold">趨勢</h2>
         <div
           class="relative flex rounded-full bg-slate-200 dark:bg-neutral-800"

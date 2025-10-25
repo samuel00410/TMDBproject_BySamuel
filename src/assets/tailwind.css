@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-light: #ffffff;
+  --color-primary-dark: #1e293b;
+}
+
+/* 共用切換按鈕樣式 */
+@layer components {
+  .btn-filter {
+    @apply px-3 py-1 rounded-full text-sm bg-slate-200 dark:bg-neutral-800 text-slate-900 dark:text-white transition-colors hover:bg-slate-300 dark:hover:bg-neutral-700;
+  }
+
+  .btn-filter-active {
+    @apply px-3 py-1 rounded-full text-sm bg-blue-500 dark:bg-blue-600 text-white transition-colors hover:bg-blue-600 dark:hover:bg-blue-700;
+  }
+}
