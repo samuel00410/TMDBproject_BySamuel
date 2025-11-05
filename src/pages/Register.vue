@@ -70,7 +70,7 @@
 </template>
 
 <script setup lang="ts">
-import { reactive, ref, computed } from "vue";
+import { reactive, ref, computed, onMounted } from "vue";
 import { useRouter } from "vue-router";
 import { type iRegisterForm } from "../types/iAuth/iAuth";
 import { useAuth } from "../composables/useAuth";
